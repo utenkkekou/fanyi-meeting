@@ -11,3 +11,5 @@ swift build
 ```
 
 This is a source prototype, not a validated conferencing product. Provider and virtual-audio integration may require configuration and has not been end-to-end verified on this release. Use audio capture and translated voice only with participants' informed permission and in accordance with meeting rules. No recordings, credentials or private data are included.
+
+Local build verification (2026-12-29): `swift build` completed successfully, with concurrency warnings. No microphone, conference, or provider integration test was run.
